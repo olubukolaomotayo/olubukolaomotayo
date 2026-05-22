@@ -2,7 +2,7 @@
 
 **QA Director | 20 years in software testing | Security-informed quality practice**
 
-I lead quality engineering with a depth of experience built across nearly two decades in software testing in the financial services domian. Currently, Director of QA at a proptech, Home Trumpeter.
+I lead quality engineering with a depth of experience built across nearly two decades in software testing in the financial services domain. Currently, Director of QA at a proptech, Home Trumpeter.
 
 ## What I do
 
